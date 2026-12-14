@@ -15,23 +15,6 @@
         "dato_sintetico": true
       }
     },
-  {
-  "type": "FeatureCollection",
-  "name": "Puntos sintéticos de ejemplo",
-  "features": [
-    {
-      "type": "Feature",
-      "id": "punto-04",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [2.1774, 41.3891]
-      },
-      "properties": {
-        "nombre": "Punto de ejemplo Clase",
-        "tema": "Clase",
-        "dato_sintetico": true
-      }
-    },
     {
       "type": "Feature",
       "id": "punto-02",
